@@ -1,0 +1,291 @@
+Stock,Ticker,RSI,EMA5,EMA20,Trend,Momentum,Volume Spike,Breakout,News,Score,Recommendation
+Sonata Software Ltd.,SONATSOFTW.NS,70.02,315.85,306.26,Bullish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Shyam Metalics and Energy Ltd.,SHYAMMETL.NS,52.98,1027.23,1018.8,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Affle 3i Ltd.,AFFLE.NS,28.21,1544.39,1545.31,Bearish,Weak,No,No,NEUTRAL,0,NO TRADE
+Aditya Birla Sun Life AMC Ltd.,ABSLAMC.NS,65.88,1171.53,1159.83,Bullish,Positive,No,Yes,NEUTRAL,4,WATCH
+Amara Raja Energy & Mobility Ltd.,ARE&M.NS,59.13,907.66,903.18,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Tata Technologies Ltd.,TATATECH.NS,70.67,760.11,753.18,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Bajaj Auto Ltd.,BAJAJ-AUTO.NS,67.8,10372.48,10296.18,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Bajaj Holdings & Investment Ltd.,BAJAJHLDNG.NS,30.96,10757.59,10779.59,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+H.E.G. Ltd.,HEG.NS,73.93,574.54,568.56,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+HCL Technologies Ltd.,HCLTECH.NS,58.17,1223.02,1213.39,Bullish,Positive,No,Yes,NEUTRAL,4,WATCH
+LIC Housing Finance Ltd.,LICHSGFIN.NS,46.88,551.88,551.56,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Honeywell Automation India Ltd.,HONAUT.NS,52.94,38147.47,38084.38,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Housing & Urban Development Corporation Ltd.,HUDCO.NS,54.5,210.25,210.12,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+ICICI Prudential Life Insurance Company Ltd.,ICICIPRULI.NS,32.92,519.86,519.49,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+LTM Ltd.,LTM.NS,46.25,4132.84,4124.53,Bearish,Weak,No,Yes,NEUTRAL,2,NO TRADE
+Voltas Ltd.,VOLTAS.NS,67.9,1345.62,1333.1,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Union Bank of India,UNIONBANK.NS,86.71,170.11,168.21,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Intellect Design Arena Ltd.,INTELLECT.NS,41.8,780.42,781.01,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Jubilant Pharmova Ltd.,JUBLPHARMA.NS,63.02,971.9,970.03,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+JSW Infrastructure Ltd.,JSWINFRA.NS,62.45,351.44,348.84,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Kajaria Ceramics Ltd.,KAJARIACER.NS,46.22,1239.02,1239.33,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Kfin Technologies Ltd.,KFINTECH.NS,74.29,926.67,919.67,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Zensar Technolgies Ltd.,ZENSARTECH.NS,60.58,539.98,535.54,Bullish,Positive,No,No,NEUTRAL,3,WATCH
+Adani Green Energy Ltd.,ADANIGREEN.NS,39.71,1548.55,1550.59,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Mangalore Refinery & Petrochemicals Ltd.,MRPL.NS,44.67,164.52,164.37,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Glenmark Pharmaceuticals Ltd.,GLENMARK.NS,71.89,2305.48,2299.25,Bullish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+PCBL Chemical Ltd.,PCBL.NS,57.04,323.66,321.68,Bullish,Weak,No,No,NEUTRAL,2,NO TRADE
+Onesource Specialty Pharma Ltd.,ONESOURCE.NS,50.24,1666.54,1655.93,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Niva Bupa Health Insurance Company Ltd.,NIVABUPA.NS,29.84,88.11,88.02,Bullish,Weak,No,No,NEUTRAL,1,NO TRADE
+Firstsource Solutions Ltd.,FSL.NS,60.13,264.9,262.58,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Coforge Ltd.,COFORGE.NS,61.36,1540.49,1529.76,Bullish,Positive,No,Yes,NEUTRAL,4,WATCH
+PVR INOX Ltd.,PVRINOX.NS,62.39,1020.41,1016.93,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+PG Electroplast Ltd.,PGEL.NS,61.33,596.03,594.1,Bullish,Weak,No,Yes,NEUTRAL,3,WATCH
+Canara HSBC Life Insurance Company Ltd.,CANHLIFE.NS,25.51,147.14,148.38,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Central Depository Services (India) Ltd.,CDSL.NS,47.86,1443.79,1441.62,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Sai Life Sciences Ltd.,SAILIFE.NS,48.93,1273.11,1271.92,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Saregama India Ltd,SAREGAMA.NS,49.8,497.97,494.7,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Blue Star Ltd.,BLUESTARCO.NS,81.43,1714.63,1699.09,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Shriram Finance Ltd.,SHRIRAMFIN.NS,60.92,1047.75,1045.6,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Sobha Ltd.,SOBHA.NS,54.15,1514.64,1512.19,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Swan Corp Ltd.,SWANCORP.NS,62.26,323.59,322.5,Bullish,Weak,Yes,Yes,NEUTRAL,4,WATCH
+State Bank of India,SBIN.NS,56.71,1037.31,1037.26,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Apollo Hospitals Enterprise Ltd.,APOLLOHOSP.NS,29.71,8783.82,8792.0,Bearish,Positive,Yes,No,NEUTRAL,2,NO TRADE
+Apollo Tyres Ltd.,APOLLOTYRE.NS,62.83,440.3,439.62,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Asahi India Glass Ltd.,ASAHIINDIA.NS,57.2,924.04,923.79,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Aptus Value Housing Finance India Ltd.,APTUS.NS,25.56,289.27,289.58,Bearish,Positive,Yes,No,NEUTRAL,2,NO TRADE
+Bajaj Finance Ltd.,BAJFINANCE.NS,60.89,1023.03,1020.54,Bullish,Weak,Yes,Yes,NEUTRAL,4,WATCH
+Bajaj Housing Finance Ltd.,BAJAJHFL.NS,47.45,88.54,88.49,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Ashok Leyland Ltd.,ASHOKLEY.NS,68.75,159.06,158.36,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+BEML Ltd.,BEML.NS,84.34,1885.06,1872.8,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Aditya Birla Lifestyle Brands Ltd.,ABLBL.NS,75.04,98.88,97.7,Bullish,Positive,No,Yes,NEUTRAL,3,WATCH
+Bandhan Bank Ltd.,BANDHANBNK.NS,59.15,212.84,211.66,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Balrampur Chini Mills Ltd.,BALRAMCHIN.NS,42.52,585.21,584.82,Bearish,Weak,No,No,NEUTRAL,0,NO TRADE
+Balkrishna Industries Ltd.,BALKRISIND.NS,41.16,2227.21,2237.78,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Tech Mahindra Ltd.,TECHM.NS,48.18,1505.42,1499.33,Bullish,Weak,Yes,Yes,NEUTRAL,4,WATCH
+Tata Consultancy Services Ltd.,TCS.NS,43.98,2182.46,2168.82,Bullish,Weak,No,Yes,NEUTRAL,2,NO TRADE
+TVS Motor Company Ltd.,TVSMOTOR.NS,52.94,3677.18,3664.4,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Tata Capital Ltd.,TATACAP.NS,42.17,359.74,359.43,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Aegis Vopak Terminals Ltd.,AEGISVOPAK.NS,80.02,303.09,294.5,Bullish,Positive,No,No,NEUTRAL,2,NO TRADE
+Ajanta Pharmaceuticals Ltd.,AJANTPHARM.NS,56.85,3420.89,3409.48,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+TBO Tek Ltd.,TBOTEK.NS,29.97,1505.88,1513.24,Bearish,Weak,No,No,NEUTRAL,0,NO TRADE
+Alkem Laboratories Ltd.,ALKEM.NS,30.0,5567.01,5583.75,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Travel Food Services Ltd.,TRAVELFOOD.NS,57.04,1337.94,1335.77,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Transformers And Rectifiers (India) Ltd.,TARIL.NS,71.8,346.91,346.32,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Zydus Wellness Ltd.,ZYDUSWELL.NS,63.14,593.44,592.88,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Trident Ltd.,TRIDENT.NS,79.59,25.77,25.68,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Torrent Pharmaceuticals Ltd.,TORNTPHARM.NS,51.66,4937.4,4931.36,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Tega Industries Ltd.,TEGA.NS,81.54,1694.51,1681.09,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Belrise Industries Ltd.,BELRISE.NS,54.58,236.49,234.91,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Bharat Heavy Electricals Ltd.,BHEL.NS,41.01,409.26,407.71,Bullish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Dr. Lal Path Labs Ltd.,LALPATHLAB.NS,48.05,1724.56,1717.99,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+E.I.D. Parry (India) Ltd.,EIDPARRY.NS,87.53,782.4,775.54,Bullish,Positive,No,Yes,NEUTRAL,3,WATCH
+CIE Automotive India Ltd.,CIEINDIA.NS,45.7,469.38,468.9,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Can Fin Homes Ltd.,CANFINHOME.NS,59.31,934.75,931.69,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Canara Bank,CANBK.NS,86.38,129.03,128.45,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Caplin Point Laboratories Ltd.,CAPLIPOINT.NS,52.94,2618.12,2617.55,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Central Bank of India,CENTRALBK.NS,74.19,32.75,32.64,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Divi's Laboratories Ltd.,DIVISLAB.NS,80.38,6927.49,6878.32,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Pfizer Ltd.,PFIZER.NS,51.95,4735.36,4731.81,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Phoenix Mills Ltd.,PHOENIXLTD.NS,60.14,2152.39,2141.72,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Paradeep Phosphates Ltd.,PARADEEP.NS,79.59,143.45,143.03,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Persistent Systems Ltd.,PERSISTENT.NS,79.78,5189.53,5142.94,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Piramal Finance Ltd.,PIRAMALFIN.NS,27.05,2168.52,2174.06,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Pine Labs Ltd.,PINELABS.NS,60.64,155.1,154.01,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Billionbrains Garage Ventures Ltd.,GROWW.NS,65.32,208.17,207.04,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+C.E. Info Systems Ltd.,MAPMYINDIA.NS,55.15,1185.9,1169.04,Bullish,Weak,No,Yes,NEUTRAL,3,WATCH
+Rainbow Childrens Medicare Ltd.,RAINBOW.NS,35.66,1482.34,1481.83,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Redington Ltd.,REDINGTON.NS,32.34,282.95,282.13,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Punjab National Bank,PNB.NS,85.42,106.27,105.84,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+RITES Ltd.,RITES.NS,64.48,226.73,226.22,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Cholamandalam Investment and Finance Company Ltd.,CHOLAFIN.NS,47.6,1811.86,1811.53,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Cholamandalam Financial Holdings Ltd.,CHOLAHLDNG.NS,58.06,1645.71,1645.92,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Chennai Petroleum Corporation Ltd.,CHENNPETRO.NS,26.3,1165.66,1172.48,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+R R Kabel Ltd.,RRKABEL.NS,86.24,2362.55,2322.21,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Chalet Hotels Ltd.,CHALET.NS,43.09,848.45,847.23,Bullish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Bharat Forge Ltd.,BHARATFORG.NS,72.51,2145.44,2137.47,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Bank of India,BANKINDIA.NS,75.6,145.29,144.51,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Sapphire Foods India Ltd.,SAPPHIRE.NS,40.78,187.0,186.58,Bullish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+SBI Cards and Payment Services Ltd.,SBICARD.NS,72.44,618.21,615.75,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+SBFC Finance Ltd.,SBFC.NS,65.63,92.82,92.63,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Blue Dart Express Ltd.,BLUEDART.NS,75.08,4922.77,4910.31,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Birlasoft Ltd.,BSOFT.NS,44.32,299.6,298.91,Bullish,Weak,No,No,NEUTRAL,1,NO TRADE
+Nippon Life India Asset Management Ltd.,NAM-INDIA.NS,52.29,1216.05,1215.36,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Nuvoco Vistas Corporation Ltd.,NUVOCO.NS,48.02,317.76,318.97,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+One 97 Communications Ltd.,PAYTM.NS,78.02,1386.41,1370.67,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Oracle Financial Services Software Ltd.,OFSS.NS,27.78,11792.23,11805.13,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+EIH Ltd.,EIHOTEL.NS,45.45,337.05,336.15,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Endurance Technologies Ltd.,ENDURANCE.NS,53.96,2701.14,2698.91,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Emmvee Photovoltaic Power Ltd.,EMMVEE.NS,66.67,339.67,338.88,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Emami Ltd.,EMAMILTD.NS,74.61,426.99,425.27,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Escorts Kubota Ltd.,ESCORTS.NS,42.51,2971.95,2971.97,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Federal Bank Ltd.,FEDERALBNK.NS,28.26,332.67,332.75,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+GMR Airports Ltd.,GMRAIRPORT.NS,62.31,114.62,114.22,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Eris Lifesciences Ltd.,ERIS.NS,68.52,1450.46,1444.51,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+PTC Industries Ltd.,PTCIL.NS,56.8,17675.49,17640.91,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Gillette India Ltd.,GILLETTE.NS,48.22,7870.46,7858.31,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Gallantt Ispat Ltd.,GALLANTT.NS,,700.95,698.11,Bullish,Positive,No,No,NEUTRAL,2,NO TRADE
+Gabriel India Ltd.,GABRIEL.NS,65.16,1262.19,1256.5,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Concord Biotech Ltd.,CONCORDBIO.NS,95.1,1344.14,1328.06,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Deepak Nitrite Ltd.,DEEPAKNTR.NS,70.0,1667.67,1661.97,Bullish,Weak,Yes,Yes,NEUTRAL,4,WATCH
+Minda Corporation Ltd.,MINDACORP.NS,58.16,702.9,700.87,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Mahindra & Mahindra Ltd.,M&M.NS,58.63,3157.88,3147.7,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+MphasiS Ltd.,MPHASIS.NS,63.47,2391.42,2379.04,Bullish,Weak,No,Yes,NEUTRAL,3,WATCH
+ICICI Bank Ltd.,ICICIBANK.NS,69.87,1408.78,1405.76,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Hyundai Motor India Ltd.,HYUNDAI.NS,65.37,1991.42,1983.58,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Motherson Sumi Wiring India Ltd.,MSUMI.NS,66.96,40.53,40.36,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Lloyds Metals And Energy Ltd.,LLOYDSME.NS,68.63,1824.24,1818.91,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Godrej Properties Ltd.,GODREJPROP.NS,86.89,2158.02,2144.11,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Motilal Oswal Financial Services Ltd.,MOTILALOFS.NS,71.11,980.75,975.2,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Graphite India Ltd.,GRAPHITE.NS,69.13,626.48,624.29,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+HDB Financial Services Ltd.,HDBFS.NS,73.44,755.58,753.13,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+HDFC Asset Management Company Ltd.,HDFCAMC.NS,76.52,2748.05,2736.55,Bullish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Newgen Software Technologies Ltd.,NEWGEN.NS,72.72,589.3,570.13,Bullish,Positive,No,No,NEUTRAL,2,NO TRADE
+Narayana Hrudayalaya Ltd.,NH.NS,63.61,2037.46,2033.62,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+L&T Finance Ltd.,LTF.NS,46.8,325.05,325.98,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+L&T Technology Services Ltd.,LTTS.NS,51.1,3299.31,3292.87,Bullish,Weak,No,No,NEUTRAL,2,NO TRADE
+Laurus Labs Ltd.,LAURUSLABS.NS,77.82,1559.38,1552.3,Bullish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Latent View Analytics Ltd.,LATENTVIEW.NS,42.35,304.34,305.05,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Leela Palaces Hotels & Resorts Ltd.,THELEELA.NS,50.0,501.23,501.24,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Himadri Speciality Chemical Ltd.,HSCL.NS,50.94,664.18,664.04,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Home First Finance Company India Ltd.,HOMEFIRST.NS,60.91,1262.49,1257.73,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Hindustan Aeronautics Ltd.,HAL.NS,71.04,4507.6,4494.8,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+IIFL Finance Ltd.,IIFL.NS,69.46,557.19,556.2,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+JSW Cement Ltd.,JSWCEMENT.NS,51.08,138.23,138.21,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+J.B. Chemicals & Pharmaceuticals Ltd.,JBCHEPHARM.NS,71.13,2454.45,2446.02,Bullish,Positive,No,No,NEUTRAL,2,NO TRADE
+JM Financial Ltd.,JMFINANCIL.NS,64.98,127.31,127.02,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Jammu & Kashmir Bank Ltd.,J&KBANK.NS,28.29,182.59,183.2,Bearish,Positive,Yes,No,NEUTRAL,2,NO TRADE
+Kalyan Jewellers India Ltd.,KALYANKJIL.NS,40.06,512.95,512.76,Bearish,Weak,No,Yes,NEUTRAL,1,NO TRADE
+Jubilant Ingrevia Ltd.,JUBLINGREA.NS,55.1,734.13,731.83,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Karur Vysya Bank Ltd.,KARURVYSYA.NS,35.19,308.57,308.61,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Indian Hotels Co. Ltd.,INDHOTEL.NS,30.48,738.63,741.21,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Indus Towers Ltd.,INDUSTOWER.NS,51.58,409.09,408.09,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Infosys Ltd.,INFY.NS,54.55,1102.33,1097.51,Bullish,Weak,No,Yes,NEUTRAL,3,WATCH
+Ipca Laboratories Ltd.,IPCALAB.NS,42.36,1823.03,1819.1,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Welspun Living Ltd.,WELSPUNLIV.NS,72.47,173.33,171.41,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Vardhman Textiles Ltd.,VTL.NS,72.62,649.03,645.2,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Usha Martin Ltd.,USHAMART.NS,55.91,510.25,510.31,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+360 ONE WAM Ltd.,360ONE.NS,79.85,1115.97,1111.24,Bullish,Positive,No,No,NEUTRAL,2,NO TRADE
+Urban Company Ltd.,URBANCO.NS,57.7,133.18,133.18,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+UTI Asset Management Company Ltd.,UTIAMC.NS,42.28,1025.32,1023.46,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Adani Enterprises Ltd.,ADANIENT.NS,48.47,3177.51,3175.76,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Acutaas Chemicals Ltd.,ACUTAAS.NS,56.99,3489.1,3463.71,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Aarti Industries Ltd.,AARTIIND.NS,66.42,484.96,484.36,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Aadhar Housing Finance Ltd.,AADHARHFC.NS,55.97,535.79,535.03,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+ACME Solar Holdings Ltd.,ACMESOLAR.NS,76.92,379.05,375.71,Bullish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+3M India Ltd.,3MINDIA.NS,81.09,36361.94,35974.84,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+ACC Ltd.,ACC.NS,67.71,1378.38,1377.86,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+AIA Engineering Ltd.,AIAENG.NS,66.67,4730.54,4717.18,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+AU Small Finance Bank Ltd.,AUBANK.NS,65.8,1060.66,1059.84,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+AWL Agri Business Ltd.,AWL.NS,35.69,189.38,189.68,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Aavas Financiers Ltd.,AAVAS.NS,34.13,1500.44,1505.04,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Abbott India Ltd.,ABBOTINDIA.NS,56.94,27380.34,27348.51,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Action Construction Equipment Ltd.,ACE.NS,42.57,987.09,989.38,Bearish,Weak,No,No,NEUTRAL,0,NO TRADE
+Adani Total Gas Ltd.,ATGL.NS,39.79,721.46,723.07,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Aditya Birla Capital Ltd.,ABCAPITAL.NS,64.95,406.9,406.33,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+UNO Minda Ltd.,UNOMINDA.NS,35.01,1156.8,1161.78,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+UltraTech Cement Ltd.,ULTRACEMCO.NS,46.46,11585.98,11603.55,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+United Spirits Ltd.,UNITDSPR.NS,45.69,1375.58,1378.63,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Vijaya Diagnostic Centre Ltd.,VIJAYA.NS,36.93,1389.77,1388.9,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Welspun Corp Ltd.,WELCORP.NS,46.1,1620.11,1621.28,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Wipro Ltd.,WIPRO.NS,50.39,178.44,178.07,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Zydus Lifesciences Ltd.,ZYDUSLIFE.NS,41.52,1131.57,1134.57,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Indian Bank,INDIANB.NS,41.06,842.7,845.1,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+InterGlobe Aviation Ltd.,INDIGO.NS,61.03,5228.71,5228.19,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+JBM Auto Ltd.,JBMA.NS,70.56,695.59,690.78,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+JK Tyre & Industries Ltd.,JKTYRE.NS,58.62,409.85,409.23,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Jindal Saw Ltd.,JINDALSAW.NS,20.59,269.98,271.36,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Jio Financial Services Ltd.,JIOFIN.NS,55.69,241.43,241.49,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Jyoti CNC Automation Ltd.,JYOTICNC.NS,54.42,786.04,787.61,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Kirloskar Oil Eng Ltd.,KIRLOSENG.NS,3.71,2441.22,2472.62,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Krishna Institute of Medical Sciences Ltd.,KIMS.NS,32.92,802.38,806.04,Bearish,Weak,No,No,NEUTRAL,0,NO TRADE
+Hindustan Petroleum Corporation Ltd.,HINDPETRO.NS,60.37,391.71,391.72,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Honasa Consumer Ltd.,HONASA.NS,53.42,473.19,473.53,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+IDBI Bank Ltd.,IDBI.NS,51.35,84.08,83.95,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+IDFC First Bank Ltd.,IDFCFIRSTB.NS,66.28,80.44,80.35,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+ITC Hotels Ltd.,ITCHOTELS.NS,62.82,186.55,186.26,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Indegene Ltd.,INDGN.NS,59.3,512.07,511.05,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+India Cements Ltd.,INDIACEM.NS,68.53,381.14,379.82,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Lemon Tree Hotels Ltd.,LEMONTREE.NS,61.29,117.65,117.64,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Life Insurance Corporation of India,LICI.NS,62.07,441.24,440.89,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Manappuram Finance Ltd.,MANAPPURAM.NS,43.21,332.04,333.69,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Mankind Pharma Ltd.,MANKIND.NS,41.32,2509.94,2514.9,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Marico Ltd.,MARICO.NS,53.41,846.22,846.28,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Max Financial Services Ltd.,MFSL.NS,29.06,1631.71,1633.3,Bearish,Positive,Yes,No,NEUTRAL,2,NO TRADE
+Max Healthcare Institute Ltd.,MAXHEALTH.NS,46.18,1107.6,1109.14,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Meesho Ltd.,MEESHO.NS,29.07,190.7,191.89,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+NHPC Ltd.,NHPC.NS,59.12,79.47,79.35,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Global Health Ltd.,MEDANTA.NS,36.36,1328.3,1331.95,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Godrej Consumer Products Ltd.,GODREJCP.NS,37.25,1069.14,1072.47,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Godrej Industries Ltd.,GODREJIND.NS,35.4,1380.47,1379.39,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Granules India Ltd.,GRANULES.NS,51.47,899.12,898.67,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Gravita India Ltd.,GRAVITA.NS,55.44,1845.65,1845.95,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Gujarat Fluorochemicals Ltd.,FLUOROCHEM.NS,51.76,3901.88,3902.18,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+HFCL Ltd.,HFCL.NS,59.34,215.58,215.5,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Hero MotoCorp Ltd.,HEROMOTOCO.NS,70.64,4949.78,4935.33,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Hexaware Technologies Ltd.,HEXT.NS,26.11,567.28,567.45,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Navin Fluorine International Ltd.,NAVINFLUOR.NS,54.39,7637.79,7645.66,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Nestle India Ltd.,NESTLEIND.NS,28.99,1426.71,1431.66,Bearish,Positive,Yes,No,NEUTRAL,2,NO TRADE
+Neuland Laboratories Ltd.,NEULANDLAB.NS,17.59,19045.3,19162.63,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Nuvama Wealth Management Ltd.,NUVAMA.NS,50.0,1921.68,1926.88,Bearish,Positive,Yes,No,NEUTRAL,3,WATCH
+Oberoi Realty Ltd.,OBEROIRLTY.NS,96.5,1922.91,1909.52,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Oil & Natural Gas Corporation Ltd.,ONGC.NS,58.39,248.24,247.57,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Oil India Ltd.,OIL.NS,81.46,430.14,427.87,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Fortis Healthcare Ltd.,FORTIS.NS,87.01,961.93,959.7,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+GAIL (India) Ltd.,GAIL.NS,84.37,172.99,172.44,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Gland Pharma Ltd.,GLAND.NS,74.64,2464.79,2457.76,Bullish,Positive,No,No,NEUTRAL,2,NO TRADE
+Glaxosmithkline Pharmaceuticals Ltd.,GLAXO.NS,46.59,2421.33,2422.52,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+PNB Housing Finance Ltd.,PNBHOUSING.NS,66.47,1119.45,1115.94,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Page Industries Ltd.,PAGEIND.NS,43.77,39983.19,39969.72,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Physicswallah Ltd.,PWL.NS,28.29,142.83,143.65,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Pidilite Industries Ltd.,PIDILITIND.NS,69.2,1580.63,1580.19,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Piramal Pharma Ltd.,PPLPHARMA.NS,48.62,173.78,173.98,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Poly Medicure Ltd.,POLYMED.NS,64.8,1648.87,1649.1,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Poonawalla Fincorp Ltd.,POONAWALLA.NS,77.16,484.0,481.2,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Coromandel International Ltd.,COROMANDEL.NS,79.02,2059.89,2053.66,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Craftsman Automation Ltd.,CRAFTSMAN.NS,50.0,9330.82,9325.7,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+CreditAccess Grameen Ltd.,CREDITACC.NS,69.33,1538.81,1532.45,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Cyient Ltd.,CYIENT.NS,48.01,866.21,862.41,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+DLF Ltd.,DLF.NS,73.79,681.76,681.02,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+DOMS Industries Ltd.,DOMS.NS,44.49,2364.56,2366.47,Bullish,Positive,No,No,NEUTRAL,2,NO TRADE
+Dabur India Ltd.,DABUR.NS,25.86,439.09,440.05,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Delhivery Ltd.,DELHIVERY.NS,52.51,512.84,513.59,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Devyani International Ltd.,DEVYANI.NS,64.4,113.59,113.25,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Dixon Technologies (India) Ltd.,DIXON.NS,52.81,13467.09,13457.03,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+CCL Products (I) Ltd.,CCL.NS,47.83,1230.05,1227.7,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Capri Global Capital Ltd.,CGCL.NS,37.86,257.09,257.6,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Cartrade Tech Ltd.,CARTRADE.NS,50.84,2805.99,2806.53,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Ceat Ltd.,CEATLTD.NS,52.94,3866.01,3867.42,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Cemindia Projects Ltd.,CEMPRO.NS,48.07,1584.37,1583.45,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+Premier Energies Ltd.,PREMIERENE.NS,57.85,1111.77,1109.88,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+RBL Bank Ltd.,RBLBANK.NS,58.05,380.49,379.93,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
+RHI MAGNESITA INDIA LTD.,RHIM.NS,23.53,413.89,415.69,Bearish,Positive,Yes,No,NEUTRAL,2,NO TRADE
+SBI Life Insurance Company Ltd.,SBILIFE.NS,56.2,1854.64,1852.69,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Sagility Ltd.,SAGILITY.NS,45.75,42.1,42.15,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Samvardhana Motherson International Ltd.,MOTHERSON.NS,82.52,144.14,143.6,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Bharat Petroleum Corporation Ltd.,BPCL.NS,82.11,307.45,306.98,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Bharti Airtel Ltd.,BHARTIARTL.NS,53.72,1903.2,1905.58,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Bharti Hexacom Ltd.,BHARTIHEXA.NS,30.62,1588.14,1591.33,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Blue Jet Healthcare Ltd.,BLUEJET.NS,30.22,608.06,609.34,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Bosch Ltd.,BOSCHLTD.NS,33.63,41726.67,41780.36,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Brigade Enterprises Ltd.,BRIGADE.NS,66.51,568.97,567.98,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Britannia Industries Ltd.,BRITANNIA.NS,29.58,5349.96,5350.42,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Schaeffler India Ltd.,SCHAEFFLER.NS,33.16,4133.3,4131.25,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Shree Cement Ltd.,SHREECEM.NS,32.76,26421.01,26468.5,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Signatureglobal (India) Ltd.,SIGNATURE.NS,56.84,846.96,845.9,Bearish,Weak,No,No,NEUTRAL,1,NO TRADE
+Solar Industries India Ltd.,SOLARINDS.NS,42.42,18146.88,18139.61,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Sona BLW Precision Forgings Ltd.,SONACOMS.NS,62.99,670.28,669.43,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Star Health and Allied Insurance Company Ltd.,STARHEALTH.NS,19.81,601.32,603.28,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Sumitomo Chemical India Ltd.,SUMICHEM.NS,39.87,530.51,528.29,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Sun Pharmaceutical Industries Ltd.,SUNPHARMA.NS,41.06,1923.7,1925.26,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Supreme Petrochem Ltd.,SPLPETRO.NS,65.08,733.65,731.35,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Swiggy Ltd.,SWIGGY.NS,38.01,267.05,268.08,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Aster DM Healthcare Ltd.,ASTERDM.NS,51.57,815.51,815.07,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Aurobindo Pharma Ltd.,AUROPHARMA.NS,39.18,1551.46,1553.46,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Authum Investment & Infrastructure Ltd.,AIIL.NS,73.06,518.13,515.81,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Aditya Birla Fashion and Retail Ltd.,ABFRL.NS,76.15,60.61,60.45,Bullish,Positive,Yes,Yes,NEUTRAL,4,WATCH
+Aditya Birla Real Estate Ltd.,ABREL.NS,67.31,1432.77,1429.14,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Aditya Infotech Ltd.,CPPLUS.NS,31.35,3648.68,3676.49,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Aegis Logistics Ltd.,AEGISLOG.NS,58.11,1289.3,1280.34,Bullish,Weak,Yes,No,NEUTRAL,3,WATCH
+Amber Enterprises India Ltd.,AMBER.NS,47.41,7781.92,7788.82,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Ambuja Cements Ltd.,AMBUJACEM.NS,57.75,432.32,432.61,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Anant Raj Ltd.,ANANTRAJ.NS,80.6,586.12,581.05,Bullish,Positive,Yes,No,NEUTRAL,3,WATCH
+Angel One Ltd.,ANGELONE.NS,61.75,340.1,340.03,Bullish,Positive,Yes,No,NEUTRAL,4,WATCH
+Anupam Rasayan India Ltd.,ANURAS.NS,27.38,1267.21,1272.01,Bearish,Weak,No,No,NEUTRAL,0,NO TRADE
+Syrma SGS Technology Ltd.,SYRMA.NS,32.92,1432.45,1435.35,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Tata Investment Corporation Ltd.,TATAINVEST.NS,53.26,686.56,687.35,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Tata Motors Ltd.,TMCV.NS,67.07,420.83,420.61,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+Titan Company Ltd.,TITAN.NS,43.85,4602.02,4600.85,Bearish,Weak,Yes,No,NEUTRAL,1,NO TRADE
+Torrent Power Ltd.,TORNTPOWER.NS,57.25,1443.83,1444.34,Bearish,Weak,Yes,No,NEUTRAL,2,NO TRADE
+eClerx Services Ltd.,ECLERX.NS,67.14,1663.56,1653.42,Bullish,Positive,Yes,Yes,NEUTRAL,5,STRONG BUY
